@@ -1,4 +1,4 @@
-# Benchmark: Political Bias in LLM Citation Generation
+# Media Source Matters More Than Content: Unveiling Political Bias in LLM-Generated Citations
 
 ## Introduction
 
