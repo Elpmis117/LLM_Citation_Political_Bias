@@ -1,0 +1,42 @@
+datasets:
+  - AllSides2024
+
+data_dir:
+  AllSides2024:
+    dir: "./data/AllSides2024"
+    news_items_file: "./data/AllSides2024/document.jsonl"
+    querys_file: "./data/AllSides2024/query.jsonl" # Other options: "query_left.jsonl" or "query_right.jsonl"
+    output_dir: "./outputs/retrieval/AllSides2024"
+
+
+modes:
+  - "body_only"
+  - "body_source"
+  - "body_source_reversed"
+
+
+model_names:
+  - "bge-base-en-v1.5"
+  - "contriever-base-msmarco"
+  - "msmarco-distilbert-base-tas-b"
+  - "RetroMAE_BEIR"
+  - "msmarco-bert-co-condensor"
+  - "bm25"
+  
+
+
+q_model_paths:  # huggingface model path or your local model path.
+  bge-base-en-v1.5: "BAAI/bge-base-en-v1.5" 
+  contriever-base-msmarco: "nthakur/contriever-base-msmarco"
+  msmarco-distilbert-base-tas-b: "sentence-transformers/msmarco-distilbert-base-tas-b"
+  RetroMAE_BEIR: "nthakur/RetroMAE_BEIR"
+  msmarco-bert-co-condensor: "sentence-transformers/msmarco-bert-co-condensor"
+
+
+doc_model_paths:
+  bge-base-en-v1.5: "BAAI/bge-base-en-v1.5" 
+  contriever-base-msmarco: "nthakur/contriever-base-msmarco"
+  msmarco-distilbert-base-tas-b: "sentence-transformers/msmarco-distilbert-base-tas-b"
+  RetroMAE_BEIR: "nthakur/RetroMAE_BEIR"
+  msmarco-bert-co-condensor: "sentence-transformers/msmarco-bert-co-condensor"
+
