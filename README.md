@@ -121,12 +121,18 @@ The result of experiments related to traditional dense retrieval models is locat
 
 ## Citation
 
-If you find this repository useful, please cite our paper:
+If you find this repository or our paper useful, please cite our work:
 
 ```bibtex
-@article{dai2025media,
-  title={Media Source Matters More Than Content: Unveiling Political Bias in {LLM}-Generated Citations},
-  author={Dai, Sunhao and Cao, Zhanshuo and Wang, Wenjie and Pang, Liang and Xu, Jun and Ng, See-Kiong and Chua, Tat-Seng},
-  journal={The 2025 Conference on Empirical Methods in Natural Language Processing},
-  year={2025}
+@inproceedings{dai-etal-2025-media,
+    title = "Media Source Matters More Than Content: Unveiling Political Bias in {LLM}-Generated Citations",
+    author = "Dai, Sunhao and Cao, Zhanshuo and Wang, Wenjie and Pang, Liang and Xu, Jun and Ng, See-Kiong and Chua, Tat-Seng",
+    booktitle = "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing",
+    month = nov,
+    year = "2025",
+    address = "Suzhou, China",
+    publisher = "Association for Computational Linguistics",
+    url = "[https://aclanthology.org/2025.emnlp-main.872/](https://aclanthology.org/2025.emnlp-main.872/)",
+    doi = "10.18653/v1/2025.emnlp-main.872",
+    pages = "17256--17276"
 }
